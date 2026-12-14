@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "series": {
   "us_cpi_inflation": {
    "name": "US CPI inflation",
@@ -94,7 +94,7 @@
      3.68
     ]
    ],
-   "updated": "2026-12-13",
+   "updated": "2026-12-14",
    "status": "ok"
   },
   "us_unemployment": {
@@ -202,7 +202,7 @@
      4.0
     ]
    ],
-   "updated": "2026-12-13",
+   "updated": "2026-12-14",
    "status": "ok"
   },
   "sg_cpi_inflation": {
@@ -670,7 +670,7 @@
      4.74
     ]
    ],
-   "updated": "2026-12-13",
+   "updated": "2026-12-14",
    "status": "ok"
   },
   "us_treasury_10y": {
@@ -922,10 +922,13 @@
      4.88
     ]
    ],
-   "updated": "2026-12-13",
+   "updated": "2026-12-14",
    "status": "ok"
   }
  },
- "failures": {},
+ "failures": {
+  "sg_cpi_inflation": "SingStat unavailable; kept previous dated values.",
+  "sg_real_gdp_growth": "SingStat unavailable; kept previous dated values."
+ },
  "note": "Public macro series only. Each series carries its own source, dates and last-successful update date. Failed refreshes keep previous dated values and are listed in failures; no values are estimated."
 }
