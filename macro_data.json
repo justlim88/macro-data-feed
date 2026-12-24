@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "series": {
   "us_cpi_inflation": {
    "name": "US CPI inflation",
@@ -94,7 +94,7 @@
      3.68
     ]
    ],
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "status": "ok"
   },
   "us_unemployment": {
@@ -202,7 +202,7 @@
      4.0
     ]
    ],
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "status": "ok"
   },
   "sg_cpi_inflation": {
@@ -210,13 +210,9 @@
    "unit": "% YoY",
    "source": "Singapore Department of Statistics (SingStat)",
    "source_url": "https://tablebuilder.singstat.gov.sg/api/table/tabledata/M213781",
-   "attribution": "Contains information from SingStat Table Builder (Singapore Department of Statistics) accessed on 2026-12-23 which is made available under the terms of the Singapore Open Data Licence version 1.0 (https://data.gov.sg/open-data-licence).",
+   "attribution": "Contains information from SingStat Table Builder (Singapore Department of Statistics) accessed on 2026-12-24 which is made available under the terms of the Singapore Open Data Licence version 1.0 (https://data.gov.sg/open-data-licence).",
    "retrieved_via": "primary",
    "points": [
-    [
-     "2024-11-01",
-     1.6
-    ],
     [
      "2024-12-01",
      1.5
@@ -308,9 +304,13 @@
     [
      "2026-10-01",
      1.9
+    ],
+    [
+     "2026-11-01",
+     2.3
     ]
    ],
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "status": "ok"
   },
   "sg_real_gdp_growth": {
@@ -318,7 +318,7 @@
    "unit": "% YoY",
    "source": "Singapore Department of Statistics (SingStat)",
    "source_url": "https://tablebuilder.singstat.gov.sg/api/table/tabledata/M015911",
-   "attribution": "Contains information from SingStat Table Builder (Singapore Department of Statistics) accessed on 2026-12-23 which is made available under the terms of the Singapore Open Data Licence version 1.0 (https://data.gov.sg/open-data-licence).",
+   "attribution": "Contains information from SingStat Table Builder (Singapore Department of Statistics) accessed on 2026-12-24 which is made available under the terms of the Singapore Open Data Licence version 1.0 (https://data.gov.sg/open-data-licence).",
    "retrieved_via": "primary",
    "points": [
     [
@@ -418,7 +418,7 @@
      6.1
     ]
    ],
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "status": "ok"
   },
   "us_treasury_2y": {
@@ -429,10 +429,6 @@
    "attribution": "Source: US Department of the Treasury, Daily Treasury Par Yield Curve Rates (US government public data).",
    "retrieved_via": "primary",
    "points": [
-    [
-     "2026-09-25",
-     4.81
-    ],
     [
      "2026-09-28",
      4.92
@@ -668,9 +664,13 @@
     [
      "2026-12-22",
      4.85
+    ],
+    [
+     "2026-12-23",
+     4.86
     ]
    ],
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "status": "ok"
   },
   "us_treasury_10y": {
@@ -681,10 +681,6 @@
    "attribution": "Source: US Department of the Treasury, Daily Treasury Par Yield Curve Rates (US government public data).",
    "retrieved_via": "primary",
    "points": [
-    [
-     "2026-09-25",
-     5.17
-    ],
     [
      "2026-09-28",
      5.24
@@ -920,9 +916,13 @@
     [
      "2026-12-22",
      5.02
+    ],
+    [
+     "2026-12-23",
+     5.03
     ]
    ],
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "status": "ok"
   }
  },
